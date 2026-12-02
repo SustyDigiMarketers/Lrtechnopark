@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LR TechnoPark - CCTV, Networking, IT Infrastructure, Automation, Fire Alarm, BMS and IT products.">
+<title>LR TechnoPark | Technology Infrastructure</title>
+<style>
+:root{--bg:#050607;--surface:#0b0e12;--surface2:#11161b;--gold:#f4b72d;--gold2:#ffd76a;--text:#f5f6f7;--muted:#9ca5ae;--line:#222a31;--max:1240px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.55}a{text-decoration:none;color:inherit}.wrap{width:min(var(--max),92%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,6,7,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.08em}.brand img{width:43px;height:43px;border-radius:50%;object-fit:cover}.links{display:flex;gap:22px;font-size:13px;color:#d6dce1}.links a:hover{color:var(--gold2)}.btn{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 18px;background:linear-gradient(135deg,var(--gold2),#d79300);color:#08090a;font-weight:900}.ghost{background:transparent;border:1px solid #374049;color:#fff}
+.hero{min-height:100vh;padding:130px 0 70px;position:relative;overflow:hidden;background:radial-gradient(circle at 80% 18%,rgba(244,183,45,.15),transparent 30%),radial-gradient(circle at 15% 75%,rgba(255,255,255,.05),transparent 25%),#050607}.grid{position:absolute;inset:0;opacity:.1;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(#000,transparent 80%)}.hero-in{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.eyebrow{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}h1{font-size:clamp(45px,6vw,78px);line-height:1;letter-spacing:-.05em;margin:14px 0 22px}.gold{color:var(--gold2)}.lead{font-size:18px;color:#c0c7ce;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-card{border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#080a0c;box-shadow:0 30px 90px #0008}.hero-card video{width:100%;height:450px;display:block;object-fit:cover}.hero-meta{padding:14px 17px;display:flex;justify-content:space-between;color:#aeb7bf;font-size:13px}
+section{padding:95px 0}.dark{background:#080a0d}.head{max-width:760px;margin-bottom:38px}.head h2{font-size:clamp(32px,4.5vw,54px);line-height:1.08;margin:9px 0 13px}.head p{font-size:17px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:24px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,var(--surface2),var(--surface));transition:.25s}.card:hover{transform:translateY(-4px);border-color:#80601d}.ico{width:45px;height:45px;border-radius:13px;background:#f4b72d18;color:var(--gold2);display:grid;place-items:center;font-size:21px}.card h3{margin:15px 0 7px}.card p{color:var(--muted);margin:0}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.reel{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#07090b}.reel video{width:100%;height:285px;display:block;object-fit:cover}.reel div{padding:15px}.reel small{color:var(--gold2);font-weight:900}
+.product-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid #333b43;background:#0b0f13;color:#dfe4e8;border-radius:999px;padding:9px 14px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--gold);color:var(--gold2)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{border:1px solid var(--line);border-radius:20px;background:#0b0e12;overflow:hidden}.product-img{height:150px;display:grid;place-items:center;background:linear-gradient(145deg,#151b21,#090b0e);font-size:52px}.product-body{padding:18px}.product-body h3{margin:0 0 7px}.spec{color:var(--muted);font-size:13px;min-height:42px}.price{font-size:22px;font-weight:900;color:var(--gold2);margin:13px 0}.small{font-size:11px;color:#78828c}.quote{font-size:12px;color:#aeb6be}
+.jobs{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}.job-list{display:grid;gap:13px}.job{border:1px solid var(--line);background:#0b0f13;border-radius:18px;padding:20px}.job-top{display:flex;justify-content:space-between;gap:10px}.tag{font-size:11px;border:1px solid #39424a;border-radius:999px;padding:5px 9px;color:var(--gold2)}.job p{color:var(--muted);margin:8px 0}.apply{margin-top:12px}.form{display:grid;gap:12px}.form input,.form select,.form textarea{width:100%;padding:13px;border-radius:12px;border:1px solid #2b343c;background:#0a0e12;color:#fff;font:inherit}.form textarea{min-height:105px}.form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact{background:radial-gradient(circle at 20% 20%,rgba(244,183,45,.12),transparent 30%),#07090b}.contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:22px}.contact-card{padding:28px;border:1px solid var(--line);border-radius:24px;background:#0c1014}.phone{font-size:22px;font-weight:900;margin:10px 0}.phone a:hover{color:var(--gold2)}
+footer{padding:32px 0;border-top:1px solid var(--line);color:#85909a}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.toast{position:fixed;right:20px;bottom:20px;background:#12171c;border:1px solid #343d45;padding:14px 18px;border-radius:14px;display:none;z-index:100}
+@media(max-width:1000px){.links{display:none}.hero-in,.jobs,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.products{grid-template-columns:repeat(3,1fr)}.reels{grid-template-columns:1fr 1fr}.hero-card video{height:380px}}
+@media(max-width:650px){section{padding:70px 0}.cards,.products,.reels{grid-template-columns:1fr}.form .row{grid-template-columns:1fr}.hero-card video{height:280px}h1{font-size:45px}.nav{height:68px}.brand span{font-size:14px}}
+</style>
+
+<style>
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#252c33;border:1px solid #252c33;border-radius:20px;overflow:hidden;margin-top:45px}.stat{background:#0b0f13;padding:23px}.stat b{font-size:28px;color:#ffd76a;display:block}.stat span{font-size:12px;color:#8f99a2}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;border:1px solid #242c33;border-radius:18px;background:#0b0f13}.num{font-weight:900;color:#ffd76a;font-size:12px;letter-spacing:.15em}.step h3{margin:9px 0}.step p{color:#8f99a2;font-size:14px}
+.industries{display:flex;flex-wrap:wrap;gap:10px}.industry{padding:12px 15px;border:1px solid #2b343c;border-radius:999px;color:#cbd2d8;background:#0a0e12}
+.faq{display:grid;gap:10px;max-width:900px}.faq details{border:1px solid #262e35;border-radius:15px;background:#0b0f13;padding:16px 18px}.faq summary{cursor:pointer;font-weight:800}.faq p{color:#929ca5;margin:12px 0 2px}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:18px}.trustbox{padding:25px;border:1px solid #252d34;border-radius:22px;background:#0b0f13}.check{margin:10px 0;color:#c9d0d6}.check b{color:#ffd76a;margin-right:8px}
+.mobile-cta{display:none}
+@media(max-width:1000px){.statbar,.process{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr}}
+@media(max-width:650px){.statbar,.process{grid-template-columns:1fr}.mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:80;gap:8px}.mobile-cta a{flex:1}.mobile-cta .btn{padding:11px 12px;font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><img src="logo.jpg"><span>LR TECHNOPARK</span></a>
+<nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="#rental">Rental</a><a href="#software">Software Solutions</a><a href="#projects">Projects</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/917339333683?text=Hello%20LR%20TechnoPark%2C%20I%20need%20a%20quotation." target="_blank">WhatsApp</a>
+</div></header>
+
+<section class="hero" id="home"><div class="grid"></div><div class="wrap hero-in">
+<div><div class="eyebrow">Security • Networking • IT Infrastructure</div><h1>Smart systems.<br><span class="gold">Strong infrastructure.</span></h1><p class="lead">LR TechnoPark provides CCTV, networking, IT infrastructure, automation, fire alarm, BMS and technology products for homes, offices and commercial environments.</p><div class="actions"><a class="btn" href="#products">Explore Products</a><a class="btn ghost" href="#careers">View Careers</a></div></div>
+<div class="hero-card"><video autoplay muted loop playsinline><source src="cctv-installation.mp4" type="video/mp4"></video><div class="hero-meta"><span>● LIVE PROJECT SHOWCASE</span><span>CCTV Installation</span></div></div>
+</div></section>
+
+
+<section><div class="wrap">
+<div class="statbar">
+<div class="stat"><b>360°</b><span>Technology support approach</span></div>
+<div class="stat"><b>6+</b><span>Core service categories</span></div>
+<div class="stat"><b>24/7</b><span>Enquiry access via WhatsApp</span></div>
+<div class="stat"><b>1 Team</b><span>Design • Supply • Install • Support</span></div>
+</div>
+<div class="trust" style="margin-top:28px">
+<div class="trustbox"><div class="eyebrow">Why LR TechnoPark</div><h2 style="font-size:32px;line-height:1.1">One technical partner for your technology needs.</h2><p style="color:#929ca5">From a single CCTV camera to a complete IT and networking infrastructure, the website now presents LR TechnoPark as a single point of contact for technology projects, products, rental and software solutions.</p></div>
+<div class="trustbox"><div class="eyebrow">What we handle</div><div class="check"><b>✓</b>Site survey & requirement analysis</div><div class="check"><b>✓</b>Product selection & quotation</div><div class="check"><b>✓</b>Installation & configuration</div><div class="check"><b>✓</b>Testing, handover & support</div><div class="check"><b>✓</b>Rental & software solution enquiries</div></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="head"><div class="eyebrow">Services</div><h2>Complete technology solutions.</h2><p>Design, supply, installation, configuration and support from one technical team.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">◉</div><h3>CCTV & Surveillance</h3><p>IP/HD cameras, NVR/DVR, remote viewing, recording and installation.</p></div>
+<div class="card"><div class="ico">⌁</div><h3>Networking Infrastructure</h3><p>LAN, Wi-Fi, switches, routers, racks, fibre and structured cabling.</p></div>
+<div class="card"><div class="ico">▣</div><h3>IT Infrastructure</h3><p>Desktop, laptop, server, storage, peripherals and business IT support.</p></div>
+<div class="card"><div class="ico">↻</div><h3>Automation & Automatic Door</h3><p>Automatic doors, smart controls and connected building solutions.</p></div>
+<div class="card"><div class="ico">△</div><h3>Fire Alarm System</h3><p>Detection, alarm, installation, commissioning and maintenance.</p></div>
+<div class="card"><div class="ico">⌗</div><h3>Building Management</h3><p>Monitoring and control of integrated building systems.</p></div>
+</div></div></section>
+
+
+<section id="rental"><div class="wrap">
+<div class="head"><div class="eyebrow">Technology Rental</div><h2>Rent the technology you need. Use it when you need it.</h2><p>Short-term and project-based rental options for meetings, events, offices, training, presentations and temporary IT requirements. Availability and final rental pricing are confirmed based on duration and configuration.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">🖥️</div><h3>Desktop / Computer Rental</h3><p>Desktop systems and complete computer setups for offices, training programs, temporary projects and events.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('Desktop / Computer Rental')">Request Rental Quote</button></div>
+<div class="card"><div class="ico">📽️</div><h3>Projector Rental</h3><p>Projectors, presentation setups and supporting accessories for meetings, classrooms, conferences and events.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('Projector Rental')">Request Rental Quote</button></div>
+<div class="card"><div class="ico">🖨️</div><h3>Printer Rental</h3><p>Laser and multifunction printer options for temporary offices, events, projects and business requirements.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('Printer Rental')">Request Rental Quote</button></div>
+<div class="card"><div class="ico">☕</div><h3>Coffee Machine Rental</h3><p>Coffee machine rental for offices, meetings, events and commercial requirements.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('Coffee Machine Rental')">Request Rental Quote</button></div>
+<div class="card"><div class="ico">📺</div><h3>Display / TV Rental</h3><p>Professional displays and presentation screens for events, conferences and temporary installations.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('Display / TV Rental')">Request Rental Quote</button></div>
+<div class="card"><div class="ico">⌨️</div><h3>IT Accessories Rental</h3><p>Temporary keyboards, mice, webcams and other supporting equipment based on project requirements.</p><button class="btn" style="margin-top:16px;width:100%" onclick="rentalQuote('IT Accessories Rental')">Request Rental Quote</button></div>
+</div>
+</div></section>
+
+<section class="dark" id="software"><div class="wrap">
+<div class="head"><div class="eyebrow">Software Solutions</div><h2>Business software. Security. Operations.</h2><p>We can help select, supply, deploy, configure and support software solutions according to business requirements and licensing terms.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">🛡️</div><h3>Endpoint Security</h3><p>Endpoint protection, antivirus, device security, policy management and security monitoring solutions.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Endpoint Security')">Get Solution</button></div>
+<div class="card"><div class="ico">🧾</div><h3>Billing & Accounting</h3><p>Accounting, invoicing, GST billing, inventory and business finance software solutions such as Tally-type accounting platforms.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Billing & Accounting Software')">Get Solution</button></div>
+<div class="card"><div class="ico">🛒</div><h3>Retail / Grocery Software</h3><p>POS billing, inventory, barcode, purchase, sales and customer management solutions for retail and grocery businesses.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Retail / Grocery POS Software')">Get Solution</button></div>
+<div class="card"><div class="ico">🏢</div><h3>Business Management</h3><p>ERP, CRM, HR, payroll, attendance and workflow solutions for growing businesses.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Business Management Software')">Get Solution</button></div>
+<div class="card"><div class="ico">🏋️</div><h3>Gym / Fitness Software</h3><p>Membership, billing, attendance, renewals, trainer and customer management for gyms and fitness centres.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Gym / Fitness Management Software')">Get Solution</button></div>
+<div class="card"><div class="ico">🏫</div><h3>School / Institute Software</h3><p>Student management, fees, attendance, communication and administration solutions for institutions.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('School / Institute Software')">Get Solution</button></div>
+<div class="card"><div class="ico">🏨</div><h3>Hotel / Restaurant Software</h3><p>POS, billing, table/order management, inventory and operational software for hospitality businesses.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Hotel / Restaurant Software')">Get Solution</button></div>
+<div class="card"><div class="ico">📦</div><h3>Inventory & Warehouse</h3><p>Stock control, purchase, sales, barcode and warehouse workflow solutions.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Inventory & Warehouse Software')">Get Solution</button></div>
+<div class="card"><div class="ico">💼</div><h3>Office Productivity</h3><p>Business productivity, collaboration, backup, email and document-management software solutions.</p><button class="btn" style="margin-top:16px;width:100%" onclick="softwareQuote('Office Productivity Software')">Get Solution</button></div>
+</div>
+</div></section>
+
+
+<section class="dark"><div class="wrap">
+<div class="head"><div class="eyebrow">How We Work</div><h2>From requirement to working system.</h2><p>A simple process customers can understand before they contact the team.</p></div>
+<div class="process">
+<div class="step"><div class="num">01 / DISCOVER</div><h3>Understand</h3><p>Requirement, site, users, coverage and budget are discussed.</p></div>
+<div class="step"><div class="num">02 / DESIGN</div><h3>Plan</h3><p>System architecture, products, quantities and scope are proposed.</p></div>
+<div class="step"><div class="num">03 / DEPLOY</div><h3>Install</h3><p>Supply, installation, configuration, testing and commissioning.</p></div>
+<div class="step"><div class="num">04 / SUPPORT</div><h3>Maintain</h3><p>Service, upgrades, rental support and future technology requirements.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="projects"><div class="wrap"><div class="head"><div class="eyebrow">Project showcase</div><h2>Real work. Real installations.</h2><p>Use your own short videos to build customer confidence.</p></div>
+<div class="reels">
+<div class="reel"><video autoplay muted loop playsinline controls><source src="cctv-installation.mp4"></video><div><small>01 / CCTV</small><h3>Camera Installation</h3></div></div>
+<div class="reel"><video autoplay muted loop playsinline controls><source src="automatic-door.mp4"></video><div><small>02 / AUTOMATION</small><h3>Automatic Door</h3></div></div>
+<div class="reel"><video autoplay muted loop playsinline controls><source src="video-door.mp4"></video><div><small>03 / VIDEO DOOR</small><h3>Smart Entry</h3></div></div>
+</div></div></section>
+
+<section id="products"><div class="wrap"><div class="head"><div class="eyebrow">Products</div><h2>IT & networking products.</h2><p>Customers can browse categories, see indicative prices and request a quotation. Prices should be updated by your team before publishing because market prices change.</p></div>
+<div class="product-bar">
+<button class="filter active" onclick="filterProducts('all',this)">All</button><button class="filter" onclick="filterProducts('laptop',this)">Laptops</button><button class="filter" onclick="filterProducts('desktop',this)">Desktops</button><button class="filter" onclick="filterProducts('switch',this)">Switches</button><button class="filter" onclick="filterProducts('network',this)">Networking</button><button class="filter" onclick="filterProducts('cctv',this)">CCTV</button>
+</div>
+<div class="products" id="productGrid">
+<div class="product" data-cat="laptop"><div class="product-img">💻</div><div class="product-body"><h3>Business Laptop</h3><div class="spec">Core-class CPU • 8/16GB RAM • 512GB SSD</div><div class="price">From ₹54,490</div><div class="quote">Indicative starting price • final quote on request</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('Business Laptop')">Get Quote</button></div></div>
+<div class="product" data-cat="laptop"><div class="product-img">▣</div><div class="product-body"><h3>Professional Laptop</h3><div class="spec">Windows Pro • 16GB RAM • 512GB SSD</div><div class="price">From ₹1,24,139</div><div class="quote">Indicative • configuration dependent</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('Professional Laptop')">Get Quote</button></div></div>
+<div class="product" data-cat="desktop"><div class="product-img">🖥️</div><div class="product-body"><h3>Business Desktop</h3><div class="spec">Business desktop • SSD • Windows • Office use</div><div class="price">Quote on Request</div><div class="quote">Configured to requirement</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('Business Desktop')">Get Quote</button></div></div>
+<div class="product" data-cat="switch"><div class="product-img">▤</div><div class="product-body"><h3>8-Port Gigabit Switch</h3><div class="spec">Gigabit LAN • Plug & Play</div><div class="price">Quote on Request</div><div class="quote">Brand/model dependent</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('8-Port Gigabit Switch')">Get Quote</button></div></div>
+<div class="product" data-cat="switch network"><div class="product-img">▤</div><div class="product-body"><h3>8-Port PoE+ Switch</h3><div class="spec">PoE+ • 4 PoE ports • Smart/managed options</div><div class="price">Quote on Request</div><div class="quote">Brand/model dependent</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('8-Port PoE+ Switch')">Get Quote</button></div></div>
+<div class="product" data-cat="switch network"><div class="product-img">▥</div><div class="product-body"><h3>24-Port Gigabit Switch</h3><div class="spec">Rackmount • Gigabit • Managed options</div><div class="price">Quote on Request</div><div class="quote">Brand/model dependent</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('24-Port Gigabit Switch')">Get Quote</button></div></div>
+<div class="product" data-cat="network"><div class="product-img">⌁</div><div class="product-body"><h3>Wi-Fi Access Point</h3><div class="spec">Business Wi-Fi • Dual-band • PoE options</div><div class="price">Quote on Request</div><div class="quote">Coverage-based recommendation</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('Wi-Fi Access Point')">Get Quote</button></div></div>
+<div class="product" data-cat="cctv"><div class="product-img">◉</div><div class="product-body"><h3>IP CCTV Camera</h3><div class="spec">Network camera • IR • NVR compatible</div><div class="price">Quote on Request</div><div class="quote">Resolution/model dependent</div><button class="btn" style="margin-top:12px;width:100%" onclick="quote('IP CCTV Camera')">Get Quote</button></div></div>
+</div></div></section>
+
+<section class="dark" id="careers"><div class="wrap jobs"><div><div class="head"><div class="eyebrow">Careers</div><h2>Build your career with LR TechnoPark.</h2><p>Technical roles for people who enjoy field installation, networking, security systems and IT infrastructure.</p></div>
+<div class="job-list">
+<div class="job"><div class="job-top"><h3>Network / IT Support Technician</h3><span class="tag">Full Time</span></div><p>LAN, Wi-Fi, switches, routers, troubleshooting and site support.</p><button class="btn apply" onclick="apply('Network / IT Support Technician')">Apply Now</button></div>
+<div class="job"><div class="job-top"><h3>CCTV Installation Technician</h3><span class="tag">Field Role</span></div><p>Camera installation, cabling, NVR configuration and service visits.</p><button class="btn apply" onclick="apply('CCTV Installation Technician')">Apply Now</button></div>
+<div class="job"><div class="job-top"><h3>Automation / Access Technician</h3><span class="tag">Technical</span></div><p>Automatic door, access and building technology installation/support.</p><button class="btn apply" onclick="apply('Automation / Access Technician')">Apply Now</button></div>
+</div></div>
+<div class="panel" style="border:1px solid var(--line);border-radius:24px;background:#0b0f13;padding:25px"><div class="eyebrow">Job application</div><h3 style="font-size:27px">Apply for a technical role</h3><form class="form" id="jobForm"><input id="jname" required placeholder="Full name"><input id="jphone" required placeholder="Phone number"><input id="jemail" type="email" placeholder="Email"><select id="jrole" required><option value="">Select role</option><option>Network / IT Support Technician</option><option>CCTV Installation Technician</option><option>Automation / Access Technician</option></select><textarea id="jmsg" placeholder="Experience / short profile"></textarea><button class="btn">Apply via WhatsApp</button></form></div>
+</div></section>
+
+
+<section><div class="wrap">
+<div class="head"><div class="eyebrow">Industries</div><h2>Solutions for different working environments.</h2><p>Use cases can be expanded as the company grows.</p></div>
+<div class="industries">
+<div class="industry">Homes & Villas</div><div class="industry">Offices</div><div class="industry">Retail & Grocery</div><div class="industry">Schools & Institutes</div><div class="industry">Gyms</div><div class="industry">Hotels & Restaurants</div><div class="industry">Warehouses</div><div class="industry">Commercial Buildings</div><div class="industry">Events & Temporary Projects</div>
+</div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="head"><div class="eyebrow">FAQ</div><h2>Common questions.</h2></div>
+<div class="faq">
+<details><summary>Can I request a CCTV quotation through the website?</summary><p>Yes. Use the WhatsApp buttons or contact section and share the location, approximate camera count and requirement.</p></details>
+<details><summary>Can I rent computers or projectors?</summary><p>Yes. The Rental section is designed for desktop/computer, projector, printer, coffee machine, display and IT accessory rental enquiries.</p></details>
+<details><summary>Do you provide software solutions?</summary><p>Yes. The Software Solutions section covers endpoint security, billing/accounting, retail POS, business management, gym, school, hospitality and inventory solutions.</p></details>
+<details><summary>Can customers apply for technical jobs?</summary><p>Yes. Candidates can select a technical vacancy and submit their basic details through the Careers section via WhatsApp.</p></details>
+<details><summary>Are product prices fixed?</summary><p>Product prices shown as indicative should be confirmed before publishing. Brand, model, configuration, stock, GST and market pricing can change.</p></details>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="head"><div class="eyebrow">Contact</div><h2>Let's discuss your project.</h2><p>For CCTV, networking, IT infrastructure, automation, fire alarm, BMS or product requirements.</p></div><a class="btn" href="https://wa.me/917339333683?text=Hello%20LR%20TechnoPark%2C%20I%20need%20a%20quotation." target="_blank">Chat on WhatsApp →</a></div><div class="contact-card"><div class="eyebrow">Coimbatore • Kalapatti</div><div class="phone"><a href="tel:+917339333683">+91 73393 33683</a></div><div class="phone"><a href="tel:+918489462856">+91 84894 62856</a></div><p style="color:var(--muted)">Insight. Innovation. Impact.</p></div></div></section>
+
+<div class="mobile-cta"><a class="btn" href="tel:+917339333683">Call</a><a class="btn" href="https://wa.me/917339333683?text=Hello%20LR%20TechnoPark%2C%20I%20need%20a%20quotation." target="_blank">WhatsApp</a><a class="btn" href="#contact">Enquiry</a></div>
+<footer><div class="wrap foot"><div>© <span id="year"></span> LR TechnoPark</div><div>CCTV • Networking • Automation • IT Infrastructure</div></div></footer><div class="toast" id="toast"></div>
+<script>
+function filterProducts(cat,el){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));el.classList.add('active');document.querySelectorAll('.product').forEach(p=>{p.style.display=(cat==='all'||p.dataset.cat.includes(cat))?'block':'none'})}
+function toast(t){const x=document.getElementById('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',2600)}
+function quote(product){const msg=`Hello LR TechnoPark, I need a quotation for: ${product}`;window.open('https://wa.me/917339333683?text='+encodeURIComponent(msg),'_blank')}
+function apply(role){document.getElementById('jrole').value=role;document.getElementById('jname').focus();location.hash='careers'}
+document.getElementById('jobForm').addEventListener('submit',e=>{e.preventDefault();const t=`Hello LR TechnoPark, I want to apply for the role: ${jrole.value}%0AName: ${jname.value}%0APhone: ${jphone.value}%0AEmail: ${jemail.value}%0AProfile: ${jmsg.value}`;window.open('https://wa.me/917339333683?text='+encodeURIComponent(t),'_blank')})
+
+function rentalQuote(item){
+ const msg=`Hello LR TechnoPark, I need a rental quotation for: ${item}%0A%0ADuration: %0AQuantity: %0ALocation: `;
+ window.open('https://wa.me/917339333683?text='+encodeURIComponent(msg),'_blank');
+}
+function softwareQuote(item){
+ const msg=`Hello LR TechnoPark, I need a software solution for: ${item}%0A%0ABusiness type: %0ANumber of users/devices: %0ARequirement: `;
+ window.open('https://wa.me/917339333683?text='+encodeURIComponent(msg),'_blank');
+}
+
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>

@@ -25,6 +25,7 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 var import_fs = __toESM(require("fs"), 1);
 var import_path = __toESM(require("path"), 1);
 var import_crypto = __toESM(require("crypto"), 1);
+var import_http = __toESM(require("http"), 1);
 var import_express = __toESM(require("express"), 1);
 var import_vite = require("vite");
 
@@ -2500,13 +2501,12 @@ async function startServer() {
   app.use(import_express.default.json({ limit: "500kb" }));
   app.use((req, res, next) => {
     res.setHeader("X-Content-Type-Options", "nosniff");
-    res.setHeader("X-Frame-Options", "SAMEORIGIN");
     res.setHeader("X-XSS-Protection", "1; mode=block");
     res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
     res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
     res.setHeader(
       "Content-Security-Policy",
-      "default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self';"
+      "default-src 'self' https: data: ws: wss: 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' https://*.google.com https://localhost.corp.google.com:26001;"
     );
     next();
   });
@@ -3335,12 +3335,39 @@ async function startServer() {
       error: "An internal server error occurred. Transaction telemetry recorded."
     });
   });
+  app.get("/robots.txt", (req, res) => {
+    const robotsPath = import_path.default.join(process.cwd(), "public", "robots.txt");
+    if (import_fs.default.existsSync(robotsPath)) {
+      res.type("text/plain").sendFile(robotsPath);
+    } else {
+      res.type("text/plain").send("User-agent: *\nAllow: /\nSitemap: https://lrtechnopark.com/sitemap.xml\n");
+    }
+  });
+  app.get("/sitemap.xml", (req, res) => {
+    const sitemapPath = import_path.default.join(process.cwd(), "public", "sitemap.xml");
+    if (import_fs.default.existsSync(sitemapPath)) {
+      res.type("application/xml").sendFile(sitemapPath);
+    } else {
+      res.status(404).send("Sitemap not found");
+    }
+  });
+  const httpServer = import_http.default.createServer(app);
   if (process.env.NODE_ENV !== "production") {
-    const vite = await (0, import_vite.createServer)({
-      server: { middlewareMode: true },
+    const vitePromise = (0, import_vite.createServer)({
+      server: {
+        middlewareMode: true,
+        hmr: process.env.DISABLE_HMR === "true" ? false : { server: httpServer }
+      },
       appType: "spa"
     });
-    app.use(vite.middlewares);
+    app.use(async (req, res, next) => {
+      try {
+        const vite = await vitePromise;
+        return vite.middlewares(req, res, next);
+      } catch (err) {
+        return next(err);
+      }
+    });
   } else {
     const distPath = import_path.default.join(process.cwd(), "dist");
     app.use(import_express.default.static(distPath));
@@ -3348,7 +3375,7 @@ async function startServer() {
       res.sendFile(import_path.default.join(distPath, "index.html"));
     });
   }
-  app.listen(PORT, "0.0.0.0", () => {
+  httpServer.listen(PORT, "0.0.0.0", () => {
     console.log(`LR Techno Park Enterprise Gateway running on port ${PORT}`);
   });
 }
