@@ -1,0 +1,12 @@
+# robots.txt for LR TechnoPark
+# Website: https://lrtechnopark.com
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /portal
+Disallow: /login
+
+# Direct Sitemaps declaration
+Sitemap: https://lrtechnopark.com/sitemap.xml
